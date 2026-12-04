@@ -3,30 +3,30 @@
     "Stock": "Apple",
     "Symbol": "AAPL",
     "Date": "2026-12-03",
-    "open": 348.54,
-    "high": 349.45,
+    "open": 349.49,
+    "high": 349.49,
     "low": 343.72,
     "close": 346.85,
-    "volume": 33074078
+    "volume": 33543945
   },
   {
     "Stock": "Microsoft",
     "Symbol": "MSFT",
     "Date": "2026-12-03",
-    "open": 469.81,
-    "high": 470.21,
+    "open": 470.31,
+    "high": 470.31,
     "low": 465.51,
     "close": 467.11,
-    "volume": 20285735
+    "volume": 20402326
   },
   {
     "Stock": "NVIDIA",
     "Symbol": "NVDA",
     "Date": "2026-12-03",
-    "open": 146.27,
+    "open": 146.17,
     "high": 152.33,
     "low": 146.1,
     "close": 150.57,
-    "volume": 263127595
+    "volume": 261817338
   }
 ]
