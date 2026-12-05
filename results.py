@@ -13,9 +13,11 @@ STOCK_NAMES = {
 DATA_DIR = Path(__file__).resolve().parent
 CSV_FILES = sorted(DATA_DIR.glob("*_daily_prices.csv"))
 OUTPUT_FILE = DATA_DIR / "latest_stock_data.json"
+SENTIMENT_FILE = DATA_DIR / "daily_sentiment.csv"
 
 
 def main():
+    sentiment = pd.read_csv(SENTIMENT_FILE, parse_dates=["date"]) if SENTIMENT_FILE.exists() else pd.DataFrame()
     if not CSV_FILES:
         print(f"No *_daily_prices.csv files found in {DATA_DIR}")
         return
@@ -46,6 +48,16 @@ def main():
             if column in df.columns:
                 value = latest[column]
                 observation[column] = int(value) if column == "volume" else float(value)
+        if not sentiment.empty:
+            stock_sentiment = sentiment[sentiment["ticker"] == symbol].copy()
+            if not stock_sentiment.empty:
+                stock_sentiment["date"] = pd.to_datetime(stock_sentiment["date"])
+                matching = stock_sentiment[stock_sentiment["date"].dt.date <= latest["date"].date()]
+                if not matching.empty:
+                    current = matching.sort_values("date").iloc[-1]
+                    observation["news_sentiment"] = float(current["sentiment_score"])
+                    observation["news_article_count"] = int(current["article_count"])
+                    observation["news_signal"] = current["sentiment_signal"]
         observations.append(observation)
 
     if observations:
