@@ -7,7 +7,19 @@
     "high": 350.9199,
     "low": 344.27,
     "close": 345.87,
-    "volume": 34402411
+    "volume": 34402411,
+    "forecast_method": "ARIMA(1,0,0); sentiment data unavailable",
+    "forecast_status": "sentiment_unavailable",
+    "forecast_as_of_date": "2026-12-04",
+    "forecast_horizon": "next trading session",
+    "forecast_sentiment_score": 0.0,
+    "forecast_training_sessions": 99,
+    "forecast_return_pct": 0.04703569765023363,
+    "forecast_close": 346.0326823674629,
+    "forecast_close_95_ci": [
+      335.5358825348017,
+      356.529482200124
+    ]
   },
   {
     "Stock": "Microsoft",
@@ -17,7 +29,19 @@
     "high": 459.16,
     "low": 446.13,
     "close": 450.0,
-    "volume": 28213238
+    "volume": 28213238,
+    "forecast_method": "ARIMA(1,0,0); sentiment data unavailable",
+    "forecast_status": "sentiment_unavailable",
+    "forecast_as_of_date": "2026-12-04",
+    "forecast_horizon": "next trading session",
+    "forecast_sentiment_score": 0.0,
+    "forecast_training_sessions": 99,
+    "forecast_return_pct": -0.06514314092939896,
+    "forecast_close": 449.7068558658177,
+    "forecast_close_95_ci": [
+      428.9393975572653,
+      470.4743141743701
+    ]
   },
   {
     "Stock": "NVIDIA",
@@ -27,6 +51,18 @@
     "high": 141.18,
     "low": 136.51,
     "close": 138.81,
-    "volume": 345830899
+    "volume": 345830899,
+    "forecast_method": "ARIMA(1,0,0); sentiment data unavailable",
+    "forecast_status": "sentiment_unavailable",
+    "forecast_as_of_date": "2026-12-04",
+    "forecast_horizon": "next trading session",
+    "forecast_sentiment_score": 0.0,
+    "forecast_training_sessions": 99,
+    "forecast_return_pct": 2.0392762291503703,
+    "forecast_close": 141.64071933368362,
+    "forecast_close_95_ci": [
+      130.15974210331723,
+      153.12169656405004
+    ]
   }
 ]
