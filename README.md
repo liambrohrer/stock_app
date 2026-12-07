@@ -1,14 +1,16 @@
 # Tracking and Predicting Stock Prices
 
-This project fetches daily prices and Alpha Vantage news sentiment for AAPL,
-MSFT, and NVDA.
+This project fetches daily prices for AAPL, MSFT, and NVDA, then collects
+company-related stories from Google News RSS and scores them locally with
+FinBERT.
 
 ## News sentiment pipeline
 
 The scheduled workflow runs `news_sentiment.py` after fetching prices. It
-requests up to 1,000 recent articles per stock, saves deduplicated source
-articles and ticker-specific sentiment scores to `news_articles.csv`, and
-aggregates relevance-weighted daily scores in `daily_sentiment.csv`.
+collects RSS headlines and summaries for the last 180 days, saves deduplicated
+articles and locally calculated ticker-specific scores to `news_articles.csv`,
+and aggregates daily scores in `daily_sentiment.csv`. The sentiment score is
+FinBERT's positive probability minus its negative probability, from -1 to +1.
 `results.py` adds the most recent available news score, article count, and a
 coarse positive/neutral/negative label to each stock in
 `latest_stock_data.json`. It also fits an ARIMAX-style SARIMAX(1,0,0) model
@@ -18,9 +20,11 @@ model interval, and training sample count. If there are fewer than 10 sessions
 with news coverage, it falls back to a price-only ARIMA forecast and marks the
 sentiment status as unavailable. At least 30 price sessions are required.
 
-The workflow uses the existing `ALPHA_VANTAGE_API_KEY` GitHub Actions secret.
-Alpha Vantage currently lists `NEWS_SENTIMENT` as a premium API function, so
-the key must have access to that endpoint. If fetching news fails, the workflow
-keeps the scheduled price update running and can use previously saved news
-files. The sentiment label is a descriptive signal, not a validated return
-forecast; evaluate it against future price data before using it for decisions.
+The `ALPHA_VANTAGE_API_KEY` secret is still used for stock prices, but news
+collection and scoring no longer call Alpha Vantage's news endpoint. RSS feeds
+usually provide headlines and summaries rather than full article text, and the
+first run can only score stories returned by the feed; later runs accumulate
+daily history. The scheduled job keeps price updates running if a feed or model
+download fails. FinBERT's published model card lists a CC BY-NC-SA 4.0 license;
+review its terms before using the model commercially. Sentiment is an input to
+the forecast, not a validated return predictor.
