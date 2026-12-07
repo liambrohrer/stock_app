@@ -16,7 +16,7 @@ CSV_FILES = sorted(DATA_DIR.glob("*_daily_prices.csv"))
 OUTPUT_FILE = DATA_DIR / "latest_stock_data.json"
 SENTIMENT_FILE = DATA_DIR / "daily_sentiment.csv"
 MIN_TRAINING_SESSIONS = 30
-MIN_SENTIMENT_SESSIONS = 10
+MIN_SENTIMENT_SESSIONS = 3
 
 
 def add_next_day_forecast(observation, prices, sentiment, symbol):
