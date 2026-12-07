@@ -16,9 +16,17 @@ coarse positive/neutral/negative label to each stock in
 `latest_stock_data.json`. It also fits an ARIMAX-style SARIMAX(1,0,0) model
 to next-session returns, using the latest known daily sentiment as an external
 input. The JSON includes the predicted return, implied closing price, a 95%
-model interval, and training sample count. If there are fewer than 10 sessions
+model interval, and training sample count. If there are fewer than 3 sessions
 with news coverage, it falls back to a price-only ARIMA forecast and marks the
 sentiment status as unavailable. At least 30 price sessions are required.
+
+Each forecast is saved in `forecast_history.csv`. On the next successful price
+update, the app matches the forecast with the next observed trading-session
+close and records signed error, absolute error, absolute percentage error,
+direction accuracy, and whether the actual close fell within the 95% interval.
+The cumulative records are also published in `forecast_history.json` for the
+website's error-over-time chart. Only resolved forecasts contribute to error
+metrics.
 
 The `ALPHA_VANTAGE_API_KEY` secret is still used for stock prices, but news
 collection and scoring no longer call Alpha Vantage's news endpoint. RSS feeds

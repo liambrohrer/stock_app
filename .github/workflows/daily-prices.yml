@@ -47,6 +47,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add latest_stock_data.json *_daily_prices.csv
+          git add forecast_history.csv forecast_history.json
           if [ -f news_articles.csv ]; then git add news_articles.csv; fi
           if [ -f daily_sentiment.csv ]; then git add daily_sentiment.csv; fi
           git diff --cached --quiet || (
