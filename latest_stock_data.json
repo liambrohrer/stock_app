@@ -8,17 +8,20 @@
     "low": 344.27,
     "close": 345.87,
     "volume": 34402411,
-    "forecast_method": "ARIMA(1,0,0); sentiment data unavailable",
-    "forecast_status": "sentiment_unavailable",
+    "news_sentiment": -0.15005191050183314,
+    "news_article_count": 13,
+    "news_signal": "negative",
+    "forecast_method": "SARIMAX(1,0,0) with daily news sentiment",
+    "forecast_status": "ok",
     "forecast_as_of_date": "2026-12-04",
     "forecast_horizon": "next trading session",
-    "forecast_sentiment_score": 0.0,
+    "forecast_sentiment_score": -0.15005191050183314,
     "forecast_training_sessions": 99,
-    "forecast_return_pct": 0.04703569765023363,
-    "forecast_close": 346.0326823674629,
+    "forecast_return_pct": 0.37932990445826453,
+    "forecast_close": 347.18198834054976,
     "forecast_close_95_ci": [
-      335.5358825348017,
-      356.529482200124
+      336.8347480173091,
+      357.52922866379055
     ]
   },
   {
@@ -30,17 +33,20 @@
     "low": 446.13,
     "close": 450.0,
     "volume": 28213238,
-    "forecast_method": "ARIMA(1,0,0); sentiment data unavailable",
-    "forecast_status": "sentiment_unavailable",
+    "news_sentiment": -0.33370978467994267,
+    "news_article_count": 18,
+    "news_signal": "negative",
+    "forecast_method": "SARIMAX(1,0,0) with daily news sentiment",
+    "forecast_status": "ok",
     "forecast_as_of_date": "2026-12-04",
     "forecast_horizon": "next trading session",
-    "forecast_sentiment_score": 0.0,
+    "forecast_sentiment_score": -0.33370978467994267,
     "forecast_training_sessions": 99,
-    "forecast_return_pct": -0.06514314092939896,
-    "forecast_close": 449.7068558658177,
+    "forecast_return_pct": -0.6973303482596468,
+    "forecast_close": 446.8620134328316,
     "forecast_close_95_ci": [
-      428.9393975572653,
-      470.4743141743701
+      426.43735453181233,
+      467.28667233385085
     ]
   },
   {
