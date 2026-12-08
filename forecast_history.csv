@@ -1,0 +1,4 @@
+ticker,as_of_date,target_date,close_at_forecast,forecast_close,forecast_return_pct,lower_95,upper_95,forecast_method,forecast_status,sentiment_score,actual_close,actual_return_pct,error_close,absolute_error,absolute_percentage_error,direction_correct,interval_hit
+AAPL,2026-12-07,,349.46,349.5846864131644,0.035679738214499074,339.2329269501157,359.936445876213,"SARIMAX(1,0,0) with daily news sentiment",ok,0.04093038856068201,,,,,,,
+MSFT,2026-12-07,,458.57,457.9480357877163,-0.13563124763583834,436.97931650674985,478.9167550686828,"SARIMAX(1,0,0) with daily news sentiment",ok,-0.2908489676192403,,,,,,,
+NVDA,2026-12-07,,130.87,124.35368738488474,-4.9792256553184675,113.61038489488479,135.09698987488466,"SARIMAX(1,0,0) with daily news sentiment",ok,-0.3670616851021082,,,,,,,
