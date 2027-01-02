@@ -7,21 +7,21 @@
     "high": 340.23,
     "low": 335.1,
     "close": 337.33,
-    "volume": 26198853,
-    "news_sentiment": -0.042985201313546516,
-    "news_article_count": 41,
+    "volume": 26294549,
+    "news_sentiment": -0.04067295899784023,
+    "news_article_count": 44,
     "news_signal": "neutral",
     "forecast_method": "SARIMAX(1,0,0) with daily news sentiment",
     "forecast_status": "ok",
     "forecast_as_of_date": "2026-12-31",
     "forecast_horizon": "next trading session",
-    "forecast_sentiment_score": -0.042985201313546516,
+    "forecast_sentiment_score": -0.04067295899784023,
     "forecast_training_sessions": 99,
-    "forecast_return_pct": 0.23818330250139855,
-    "forecast_close": 338.13346373432796,
+    "forecast_return_pct": 0.2233044280335253,
+    "forecast_close": 338.0832728270855,
     "forecast_close_95_ci": [
-      329.5131726401611,
-      346.7537548284949
+      329.4519113227453,
+      346.71463433142566
     ]
   },
   {
@@ -32,21 +32,21 @@
     "high": 462.6,
     "low": 452.97,
     "close": 457.31,
-    "volume": 14269801,
-    "news_sentiment": -0.047680928464978935,
-    "news_article_count": 20,
+    "volume": 14588033,
+    "news_sentiment": -0.036902018007822335,
+    "news_article_count": 24,
     "news_signal": "neutral",
     "forecast_method": "SARIMAX(1,0,0) with daily news sentiment",
     "forecast_status": "ok",
     "forecast_as_of_date": "2026-12-31",
     "forecast_horizon": "next trading session",
-    "forecast_sentiment_score": -0.047680928464978935,
+    "forecast_sentiment_score": -0.036902018007822335,
     "forecast_training_sessions": 99,
-    "forecast_return_pct": -0.05360787100433843,
-    "forecast_close": 457.0648458451101,
+    "forecast_return_pct": -0.04328103433485723,
+    "forecast_close": 457.1120715018833,
     "forecast_close_95_ci": [
-      440.80395055700365,
-      473.3257411332165
+      440.85072726979473,
+      473.3734157339718
     ]
   },
   {
@@ -57,21 +57,21 @@
     "high": 136.64,
     "low": 133.91,
     "close": 134.85,
-    "volume": 139552062,
-    "news_sentiment": -0.20604539823640758,
-    "news_article_count": 48,
+    "volume": 141320351,
+    "news_sentiment": -0.19649207157675516,
+    "news_article_count": 55,
     "news_signal": "negative",
     "forecast_method": "SARIMAX(1,0,0) with daily news sentiment",
     "forecast_status": "ok",
     "forecast_as_of_date": "2026-12-31",
     "forecast_horizon": "next trading session",
-    "forecast_sentiment_score": -0.20604539823640758,
+    "forecast_sentiment_score": -0.19649207157675516,
     "forecast_training_sessions": 99,
-    "forecast_return_pct": -0.6510158752762887,
-    "forecast_close": 133.97210509218993,
+    "forecast_return_pct": -0.6206016374379559,
+    "forecast_close": 134.0131186919149,
     "forecast_close_95_ci": [
-      122.18936575099279,
-      145.75484443338703
+      122.23091710752124,
+      145.79532027630856
     ]
   }
 ]
